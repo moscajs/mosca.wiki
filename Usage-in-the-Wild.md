@@ -13,3 +13,15 @@
 ### [HEINS - I/O-Hardware for the Internet of Things](http://heins.io)
 
 > HEINS is the easy way to get real world data into your app. Wire your sensors to HEINS, connect HEINS to your network, power on. Done! Now you can start creating your awesome app. You can subscribe to the internal MQTT-server. Or you can configure HEINS to publish data to an external MQTT-Server.<br/>We use MOSCA for both the MQTT-server inside HEINS and for the external MQTT-Server in our testing environment. PONTE will be used as MQTT-REST-gateway to give software developers access to the data over REST-API. <br/>Currently we are integrating WSN (wireless sensor network) giving access to wireless sensors using Bluetooth 4.0/LE, 6loWPAN or ZigBee. <br/>Stefan, Founder of [HEINS - Hardware Open Source Project](http://heins.io), [www.heins.io](http://heins.io), Twitter: [@heins_io](http://www.twitter.com/heins_io)
+
+***
+
+### [vChat](http://vendettachat.com)
+
+> vChat - a secure, private, and completely anonymous way to chat - with friends, family, or people you've never met. No Logins, no emails, no social networking, No Facebook, no Twitter, or Google search through your emails, and Amazon passing your data around like a cheap suit. vChat tracks nothing and records nothing.  We won't ask you to make an account or verify your email.  You're on your own.
+
+> vChat works by giving you a room key. You can give it to one, or as many as you like. You can manage it yourself, or we can do that for you. If you need to keep things private then password protect your room.  It’s up to you.  If you lose it, just make another.  They're free. All major browsers supported.  vChat uses industry standard messaging protocol MQTT over secure private servers. All major browsers will supported. 
+ 
+> Share text, snapshots, and audio too.  Computers and devices with a webcam and mic can share photos as well as audio. Even when no one is there, chat away, and your friends will receive your messages when they check in. Use vChat as a secure, and discrete mailbox.  
+vChat can be found at http://vendettachat.com  
+Author (Sam Matthews) can be reached at smatthews1999@gmail.com 
