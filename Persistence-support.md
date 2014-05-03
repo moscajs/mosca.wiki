@@ -1,4 +1,3 @@
-
 The persistence is automatically configured when using the
 `mosca.Server` constructor, but it needs to be explicitly wired up.
 Here is the list of all the supported databases:
