@@ -1,5 +1,3 @@
-## Using Mosca with node.js
-
 Mosca can be used into any Node.js app. 
 *As mentioned above you can use any broker that ascoltatore offers.*
 
