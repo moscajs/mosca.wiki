@@ -1,6 +1,3 @@
-#Mosca wiki:
-====================
-
 ## What is Mosca:
 Mosca is a MQTT broker. 
 That means that mosca implements the [mqtt](mqtt.org) protocol, so that you can run your own mqtt server on node.js.
