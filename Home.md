@@ -30,3 +30,7 @@ Some of the brokers it supports are the following:
 * [RabbitMQ](http://www.rabbitmq.com/) and all implementations of the [AMQP](http://www.amqp.org/) protocol.
 * [ZeroMQ](http://www.zeromq.org/) to use Mosca in a P2P fashion.
 
+
+
+
+Mosca can operate BOTH as a standalone version or as a node.js module.
