@@ -1,14 +1,17 @@
+##Get me started
 Mosca can be used into any Node.js app. 
-*As mentioned above you can use any broker that ascoltatore offers.*
+*As mentioned before you can use any broker that ascoltatore offers.*
 
 ###Ok first things first.. Lets configure the server:
 
-Get mosca.
+==============================
+##### A) Get mosca.
 ```javascript
 var mosca = require('mosca')
 ```
 
-Then configure the pub/sub settings with any one of the following. (If you ask yourself, why do we need this, read Q1 on [FAQ](https://github.com/mcollina/mosca/wiki/FAQ-%28Frequently-asked-questions%29) )
+
+##### B) Configure the pub/sub settings with any one of the following. (If you ask yourself, why do we need this, read Q1 on [FAQ](https://github.com/mcollina/mosca/wiki/FAQ-%28Frequently-asked-questions%29) )
 
 Example of pub/sub settings using:
 * **MongoDB**
@@ -68,7 +71,7 @@ var pubsubsettings = {
 * **Nothing** or just use no settings at all to store everything in memory and not in a pub/sub broker
 
 
-Then we just pass the settings object (the one we created above) on our server, through the 'backend' key.
+##### C) Then we just pass the settings object (the one we created above) on our server, through the 'backend' key.
 (! of course if you choose nothing from the above pub/sub brokers, theres no need to configure the 'backend' var, so you only configure the port.)
 ```javascript
 var settings = {
@@ -145,8 +148,8 @@ the topic and the client are passed as parameters.
 the topic and the client are passed as parameters.
 
 
-### Taratataaaa. And now, its time for a simple fully working example!
-In this example we will be using redis.
+## Taratataaaa. And now, its time for a simple fully working example!
+###In this example we will be using **redis**.
 ```javascript
 var mosca = require('mosca')
 
@@ -187,4 +190,48 @@ server.on('ready', setup);
 function setup() {
   console.log('Mosca server is up and running')
 }
+
+```
+
+###Same example, only this time we will be using **MongoDb**
+```javascript
+var mosca = require('mosca')
+
+var ascoltatore = {
+  //using ascoltatore
+  type: 'mongo',		
+  url: 'mongodb://localhost:27017/mqtt',
+  pubsubCollection: 'ascoltatori',
+  mongo: {}
+};
+
+var settings = {
+  port: 1883,
+  backend: ascoltatore
+};
+
+
+server.on('clientConnected', function(client) {
+	console.log('client connected', client.id);		
+});
+
+// fired when a message is received
+server.on('published', function(packet, client) {
+  console.log('Published', packet.payload);
+});
+
+//in case of an error
+process.on("uncaughtException", function(error) {
+  return console.log(error.stack);
+});
+
+
+var server = new mosca.Server(settings);
+server.on('ready', setup);
+
+// fired when the mqtt server is ready
+function setup() {
+  console.log('Mosca server is up and running')
+}
+
 ```
