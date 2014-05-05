@@ -143,3 +143,56 @@ the packet and the client are passed as parameters.
 the topic and the client are passed as parameters.
 * unsubscribed : when a client is unsubscribed to a topic;
 the topic and the client are passed as parameters.
+
+
+### Taratataaaa. And now, its time for a simple fully working example!
+In this example we will be using redis.
+```javascript
+var mosca = require('mosca')
+
+
+// var ascoltatore = {
+//   type: 'mongo',
+//   url: 'mongodb://localhost:27017/mqtt',
+//   pubsubCollection: 'ascoltatori',
+//   mongo: {}
+// };
+
+var ascoltatore = {
+  type: 'redis',
+  redis: require('redis'),
+  db: 12,
+  port: 6379,
+  return_buffers: true, // to handle binary payloads
+  host: "localhost"
+};
+
+var settings = {
+  port: 1883,
+  backend: ascoltatore
+};
+
+
+server.on('clientConnected', function(client) {
+	console.log('client connected', client.id);		
+});
+
+// fired when a message is received
+server.on('published', function(packet, client) {
+  console.log('Published', packet.payload);
+});
+
+//in case of an error
+process.on("uncaughtException", function(error) {
+  return console.log(error.stack);
+});
+
+
+var server = new mosca.Server(settings);
+server.on('ready', setup);
+
+// fired when the mqtt server is ready
+function setup() {
+  console.log('Mosca server is up and running')
+}
+```
