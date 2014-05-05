@@ -150,14 +150,6 @@ In this example we will be using redis.
 ```javascript
 var mosca = require('mosca')
 
-
-// var ascoltatore = {
-//   type: 'mongo',
-//   url: 'mongodb://localhost:27017/mqtt',
-//   pubsubCollection: 'ascoltatori',
-//   mongo: {}
-// };
-
 var ascoltatore = {
   type: 'redis',
   redis: require('redis'),
