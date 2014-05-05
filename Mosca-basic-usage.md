@@ -55,6 +55,25 @@ The `on()` function allows to programatically listen for messages received from 
 ```javascript
 // fired when a message is published
 server.on('published', function(packet, client) {
-  console.log('Published', packet.payload);
+console.log('Published', packet);
+console.log('Client', client);
+});
+// fired when a client connects
+server.on('clientConnected', function(client) {
+console.log('Client Connected:', client.id);
+});
+
+// fired when a client disconnects
+server.on('clientDisconnected', function(client) {
+console.log('Client Disconnected:', client.id);
 });
 ```
+
+
+
+
+###A few known events to listen for:
+* published : When a message arrives
+* clientConnected: When a mqtt client connects
+* clientDisconnected: When a mqtt client disconnects
+
