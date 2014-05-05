@@ -3,9 +3,16 @@ Mosca can be used into any Node.js app.
 
 ###Ok first things first.. Lets configure the server:
 
+Get mosca.
 ```javascript
 var mosca = require('mosca')
+```
 
+Then configure the pub/sub settings with any one of the following. (If you ask yourself, why do we need this, read Q1 on [FAQ](https://github.com/mcollina/mosca/wiki/FAQ-%28Frequently-asked-questions%29) )
+
+Example of pub/sub settings using:
+* **MongoDB**
+```javascript
 var pubsubsettings = {
   //using ascoltatore
   type: 'mongo',		
@@ -13,14 +20,31 @@ var pubsubsettings = {
   pubsubCollection: 'ascoltatori',
   mongo: {}
 };
+```
 
+* **Redis**
+```javascript
+var pubsubsettings = {
+  type: 'redis',
+  redis: require('redis'),
+  db: 12,
+  port: 6379,
+  return_buffers: true, // to handle binary payloads
+  host: "localhost"
+};
+```
+
+
+
+Then we just configure our server settings: 
+```javascript
 var settings = {
   port: 1883,			//mosca (mqtt) port
-  backend: pubsubsettings
+  backend: pubsubsettings	//pubsubsettings is the object we created above (in our example mongo)
 };
 
-var server = new mosca.Server(settings);
-server.on('ready', setup);
+var server = new mosca.Server(settings);	//here we start mosca
+server.on('ready', setup);	//on init it fires up setup()
 
 // fired when the mqtt server is ready
 function setup() {
