@@ -73,7 +73,15 @@ console.log('Client Disconnected:', client.id);
 
 
 ###A few known events to listen for:
-* published : When a message arrives
-* clientConnected: When a mqtt client connects
-* clientDisconnected: When a mqtt client disconnects
-
+* clientConnected : when a client is connected;
+the client is passed as a parameter.
+* clientDisconnecting : when a client is being disconnected;
+the client is passed as a parameter.
+* clientDisconnected : when a client is disconnected;
+the client is passed as a parameter.
+* published : when a new message is published;
+the packet and the client are passed as parameters.
+* subscribed : when a client is subscribed to a topic;
+the topic and the client are passed as parameters.
+* unsubscribed : when a client is unsubscribed to a topic;
+the topic and the client are passed as parameters.
