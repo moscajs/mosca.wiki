@@ -13,7 +13,7 @@ var mosca = require('mosca')
 
 ##### B) Configure the pub/sub settings with any one of the following. (If you ask yourself, why do we need this, read Q1 on [FAQ](https://github.com/mcollina/mosca/wiki/FAQ-%28Frequently-asked-questions%29) )
 
-In our example we will be using mongoDB, but you can check how to use others like **Redis, Mosquitto, RabbitMQ, QlobberFSQ or ZeroMQ** on [Mosca advanced usage wiki page.](https://github.com/mcollina/mosca/wiki/Mosca-advanced-usage)
+In our example we will be using mongoDB, but you can check how to use others like **Redis, Mosquitto, RabbitMQ, QlobberFSQ or ZeroMQ** on our [Mosca advanced usage wiki page.](https://github.com/mcollina/mosca/wiki/Mosca-advanced-usage)
 
 ```javascript
 var pubsubsettings = {
