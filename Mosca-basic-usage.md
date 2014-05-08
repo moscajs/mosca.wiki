@@ -71,16 +71,16 @@ var pubsubsettings = {
 * **Nothing** or just use no settings at all to store everything in memory and not in a pub/sub broker
 
 
-##### C) Then we just pass the settings object (the one we created above) on our server, through the 'backend' key.
+##### C) Then we just pass the pub/sub settings object (the one we created above) on our server (into our moscaSettings), through the 'backend' key.
 (! of course if you choose nothing from the above pub/sub brokers, theres no need to configure the 'backend' var, so you only configure the port.)
 ```javascript
-var settings = {
+var moscaSettings = {
   port: 1883,			//mosca (mqtt) port
   backend: pubsubsettings	//pubsubsettings is the object we created above 
 
 };
 
-var server = new mosca.Server(settings);	//here we start mosca
+var server = new mosca.Server(moscaSettings);	//here we start mosca
 server.on('ready', setup);	//on init it fires up setup()
 
 // fired when the mqtt server is ready
@@ -133,21 +133,6 @@ console.log('Client Disconnected:', client.id);
 
 
 
-###A few known events to listen for:
-* clientConnected : when a client is connected;
-the client is passed as a parameter.
-* clientDisconnecting : when a client is being disconnected;
-the client is passed as a parameter.
-* clientDisconnected : when a client is disconnected;
-the client is passed as a parameter.
-* published : when a new message is published;
-the packet and the client are passed as parameters.
-* subscribed : when a client is subscribed to a topic;
-the topic and the client are passed as parameters.
-* unsubscribed : when a client is unsubscribed to a topic;
-the topic and the client are passed as parameters.
-
-
 ## Taratataaaa. And now, its time for a simple fully working example!
 ###In this example we will be using **redis**.
 ```javascript
@@ -162,7 +147,7 @@ var ascoltatore = {
   host: "localhost"
 };
 
-var settings = {
+var moscaSettings = {
   port: 1883,
   backend: ascoltatore
 };
@@ -183,7 +168,7 @@ process.on("uncaughtException", function(error) {
 });
 
 
-var server = new mosca.Server(settings);
+var server = new mosca.Server(moscaSettings);
 server.on('ready', setup);
 
 // fired when the mqtt server is ready
@@ -205,7 +190,7 @@ var ascoltatore = {
   mongo: {}
 };
 
-var settings = {
+var moscaSettings = {
   port: 1883,
   backend: ascoltatore
 };
@@ -226,7 +211,7 @@ process.on("uncaughtException", function(error) {
 });
 
 
-var server = new mosca.Server(settings);
+var server = new mosca.Server(moscaSettings);
 server.on('ready', setup);
 
 // fired when the mqtt server is ready
@@ -235,3 +220,45 @@ function setup() {
 }
 
 ```
+
+
+##Further Configuration
+
+###A few known events to listen for:
+* clientConnected : when a client is connected;
+the client is passed as a parameter.
+* clientDisconnecting : when a client is being disconnected;
+the client is passed as a parameter.
+* clientDisconnected : when a client is disconnected;
+the client is passed as a parameter.
+* published : when a new message is published;
+the packet and the client are passed as parameters.
+* subscribed : when a client is subscribed to a topic;
+the topic and the client are passed as parameters.
+* unsubscribed : when a client is unsubscribed to a topic;
+the topic and the client are passed as parameters.
+
+
+###Other options of mosca (the ones we inserted in our moscaSettings var)
+  Options:
+ - `port`, the port where to create the server.
+ - `host`, the IP address of the server (see http://nodejs.org/api/net.html#net_server_listen_port_host_backlog_callback).
+ - `backend`, all the options for creating the Ascoltatore (we pass the pubsubsettings var on this one)
+ that will power this server.
+ - `ascoltatore`, By default mosca creates an ascoltatore instance under the hood. With this setting you can pass your own ascoltatore instance. (If you set that theres no need to set the `backend`)
+ - `maxInflightMessages`, the maximum number of inflight messages per client.
+ - `logger`, the options for Bunyan. (Example: {level: 'debug'} )
+ - `logger.childOf`, the parent Bunyan logger. 
+ - `persistence`, the options for the persistence. A sub-key `factory` is used to specify what persistence
+ to use.
+ - `secure`, an object that includes three properties:
+ - `port`, the port that will be used to open the secure server
+ - `keyPath`, the path to the key
+ - `certPath`, the path to the certificate
+ - `allowNonSecure`, starts both the secure and the unsecure sevrver.
+ - `http`, an object that includes the properties:
+ - `port`, the port that will be used to open the http server
+ - `bundle`, serve the bundled mqtt client
+ - `static`, serve a directory
+ - `stats`, publish the stats every 10s (default false).
+
