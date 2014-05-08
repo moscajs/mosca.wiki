@@ -39,7 +39,7 @@ var pubsubsettings = {
 
 
 
-#### **- Mosquitto** (! this uses an existing mqtt broker called mosquitto and not mosca as our mqtt server)
+#### **- Mosquitto** (! this uses an existing mqtt broker called mosquitto as the parent broker)
 ```javascript
 var pubsubsettings = {
   type: 'mqtt',
@@ -56,7 +56,7 @@ var pubsubsettings = {
  - `host`, the host to connect to;
  - `mqtt`, the mqtt module (it will automatically be required if not present).
 
-#### **- AMQP (RabbitMQ)** (! this uses an AQMP server, and not mosca as our mqtt server)
+#### **- AMQP (RabbitMQ)**
 ```javascript
 var pubsubsettings = {
   type: 'amqp',
@@ -70,7 +70,7 @@ var pubsubsettings = {
  - `exchange`, the exchange name;
  - `amqp`, the amqp module (it will automatically be required if not present);
 
-#### **- QlobberFSQ** (! this uses an AQMP server, and not mosca as our mqtt server)
+#### **- QlobberFSQ**
 You can use any of the QlobberFSQ [constructor options](https://github.com/davedoesdev/qlobber-fsq#qlobberfsqoptions), for example:
 ```javascript
 var pubsubsettings = {
@@ -91,8 +91,6 @@ var pubsubsettings = {
 
 #### **- Nothing** 
 You could just use NO settings at all and store everything in memory and not in a pub/sub broker
-
-
 
 
 ##Further Configuration
