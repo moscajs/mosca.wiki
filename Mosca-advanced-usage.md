@@ -82,6 +82,13 @@ var pubsubsettings = {
   delay: 10
 };
 ```
+#### **- ZeroMQ** 
+ - `port`, the zmq port where messages will be published;
+ - `controlPort`, the zmq port where control messages will be exchanged;
+ - `remotePorts`, the remote control ports that will be connected to;
+ - `zmq`, the zmq module (it will automatically be required if not present);
+ - `delay`, a delay that is applied to the `ready` and `closed` events (the default is 5ms);
+
 #### **- Nothing** 
 You could just use NO settings at all and store everything in memory and not in a pub/sub broker
 
