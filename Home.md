@@ -31,6 +31,10 @@ Some of the brokers it supports are the following:
 * [ZeroMQ](http://www.zeromq.org/) to use Mosca in a P2P fashion.
 
 
+## Get started
+
+To get started head right to the [basic usage page](https://github.com/mcollina/mosca/wiki/Mosca-basic-usage).
+
 
 
 Mosca can operate BOTH as a standalone version or as a node.js module.
