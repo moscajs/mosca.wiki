@@ -147,7 +147,10 @@ var ascoltatore = {
 
 var moscaSettings = {
   port: 1883,
-  backend: ascoltatore
+  backend: ascoltatore,
+  persistence: {
+    factory: mosca.persistence.Mosca
+  }
 };
 
 
