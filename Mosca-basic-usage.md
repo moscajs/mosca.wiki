@@ -105,7 +105,8 @@ var moscaSettings = {
   port: 1883,
   backend: ascoltatore,
   persistence: {
-    factory: mosca.persistence.Mongo
+    factory: mosca.persistence.Mongo,
+    url: 'mongodb://localhost:27017/mqtt'
   }
 };
 
