@@ -3,7 +3,9 @@ Since v0.13.0 Mosca support MQTT over Websocket through the
 
 It is very easy to use:
 
-**Client side:** (just an index.html file to make the calls)
+## Client side
+
+We just use an index.html file to make the calls:
 ```
 <html>
   <head>
@@ -26,48 +28,61 @@ It is very easy to use:
 </html>
 ```
 
-**Server side:**
-We augment any node application with MQTT-over-websocket
+## Standalone Mosca
+
+We can use Mosca standalone, using the command line:
+
+```bash
+npm install mosca bunyan -g
+mosca -v --http-port 3000 --http-bundle --http-static ./ | bunyan
+```
+
+## Embedded Mosca
+
+```js
+var mosca = require("./");
+var server = new mosca.Server({
+  http: {
+    port: 3000,
+    bundle: true,
+    static: './'
+  }
+});
+```
+
+## Separate HTTP Server
+
+We can also augment a node HTTP server with MQTT-over-websocket
 capabilities, just by calling the `Server#attachHttpServer` method,
 like so:
 
 ```js
-var http     = require('http)
-  , httpServ = http.createServer()
-  , mosca    = require('mosca')
-  , mqttServ = new mosca.Server();
-
-mqttServ.attachHttpServer(httpServ);
-
-httpServer.listen(3000);
-```
-
-It is also possible to serve the browserified bundle for the mqtt
-client:
-
-```
 var http     = require('http')
-  , express  = require('express')
-  , app      = express();
-  , httpServ = http.createServer(app)
-  , mosca    = require('mosca')
-  , mqttServ = new mosca.Server();
+  , httpServ = http.createServer()
+  , mosca    = require('./')
+  , mqttServ = new mosca.Server({});
 
 mqttServ.attachHttpServer(httpServ);
-mqttServ.serveBundle(app);
 
-httpServer.listen(3000);
+httpServ.listen(3000);
 ```
 
+## MQTT.js Browserify Bundle
 
-###OR if we run the standalone
+The browserified bundle for MQTT.js/Mows for the MQTT websocket client is available in the public folder of the MQTT module. You can serve it using express like so:
 
-just serve it with Mosca:
 ```
-$ mosca --http-port 3000 --http-static . --http-bundle \
-        --very-verbose | bunyan
-```
+var mosca = require("mosca");
+var broker = new mosca.Server({});
+var express = require("express");
+var http = require("http");
+var app = express()
+var srv = http.createServer(app)
+var path = require("path");
 
-And point your browser to http://localhost:3000.
+app.use(express.static(path.dirname(require.resolve("mosca")) + "/public"))
+
+app.listen(3000)
+```
 
 
