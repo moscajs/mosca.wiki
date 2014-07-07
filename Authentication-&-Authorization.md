@@ -11,7 +11,7 @@ Here is an example of a client that sends a username and a password during the c
 // Accepts the connection if the username and password are valid
 var authenticate = function(client, username, password, callback) {
   var authorized = (username === 'alice' && password === 'secret');
-  if authorized client.user = username;
+  if (authorized) client.user = username;
   callback(null, authorized);
 }
 
