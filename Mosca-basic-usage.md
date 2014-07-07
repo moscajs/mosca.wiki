@@ -110,6 +110,8 @@ var moscaSettings = {
   }
 };
 
+var server = new mosca.Server(moscaSettings);
+server.on('ready', setup);
 
 server.on('clientConnected', function(client) {
 	console.log('client connected', client.id);		
@@ -124,10 +126,6 @@ server.on('published', function(packet, client) {
 process.on("uncaughtException", function(error) {
   return console.log(error.stack);
 });
-
-
-var server = new mosca.Server(moscaSettings);
-server.on('ready', setup);
 
 // fired when the mqtt server is ready
 function setup() {
