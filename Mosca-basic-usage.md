@@ -122,11 +122,6 @@ server.on('published', function(packet, client) {
   console.log('Published', packet.payload);
 });
 
-//in case of an error
-process.on("uncaughtException", function(error) {
-  return console.log(error.stack);
-});
-
 // fired when the mqtt server is ready
 function setup() {
   console.log('Mosca server is up and running')
@@ -165,11 +160,6 @@ server.on('clientConnected', function(client) {
 // fired when a message is received
 server.on('published', function(packet, client) {
   console.log('Published', packet.payload);
-});
-
-//in case of an error
-process.on("uncaughtException", function(error) {
-  return console.log(error.stack);
 });
 
 // fired when the mqtt server is ready
