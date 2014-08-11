@@ -1,3 +1,9 @@
+### [Beebotte](https://beebotte.com)
+> Beebotte is a cloud platform providing key building blocks to accelerate the development of the Internet of Things and Real time connected applications. Beebotte supports REST, Websockets and MQTT (using Mosca) to connect anything and everything in real time.  
+[@bachwehbi](http://github.com/bachwehbi), Founder of [Beebotte](https://beebotte.com), Twitter: [@x_beebotte](https://twitter.com/x_beebotte)
+
+***
+
 ### [dynamatik.com](http://dynamatik.com)
 
 > We are building a chat application that is powered by Mosca. Mosca is super important to us as it integrates directly into our Node app, letting us focus on a single codebase rather then have multiple languages and code bases to work with - Faisal Abid, Founder of Dynamatik
