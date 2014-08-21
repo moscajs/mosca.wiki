@@ -36,5 +36,5 @@ Author (Sam Matthews) can be reached at smatthews1999@gmail.com
 
 ### [DIoTY](http://dioty.co)
 
-> DIoTY or Do Internet of Things Yourself provides you with a stable infrastructure to build your own IoT projects.  It's powered by Mosca's MQTT broker and has Node-RED to help you prototype faster.
+> DIoTY or Do Internet of Things Yourself provides you with a stable infrastructure to build your own IoT projects.  It's powered by Mosca's MQTT broker and has Node-RED to help you prototype faster. <br/>
 [@ward_vw](https://twitter.com/ward_vw) founder of [DIoTY.co](http://dioty.co/), Twitter: [@dioty_co]((https://twitter.com/dioty_co)
