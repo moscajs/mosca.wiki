@@ -31,3 +31,10 @@
 > Share text, snapshots, and audio too.  Computers and devices with a webcam and mic can share photos as well as audio. Even when no one is there, chat away, and your friends will receive your messages when they check in. Use vChat as a secure, and discrete mailbox.  
 vChat can be found at http://vendettachat.com  
 Author (Sam Matthews) can be reached at smatthews1999@gmail.com 
+
+***
+
+### [DIoTY](http://dioty.co)
+
+> DIoTY or Do Internet of Things Yourself provides you with a stable infrastructure to build your own IoT projects.  It's powered by Mosca's MQTT broker and has Node-RED to help you prototype faster.
+[@ward_vw](https://twitter.com/ward_vw) founder of [DIoTY.co](http://dioty.co/), Twitter: [@dioty_co]((https://twitter.com/dioty_co)
