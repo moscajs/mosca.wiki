@@ -1,7 +1,7 @@
 ### [Lelylan](http://lelylan.com)
 > Lelylan is a cloud platform that makes it simple to create Connected Products by providing an Open API to connect any hardware to the Web in a matter of minutes, giving developers all the tools they need to create new Apps and by offering a ready to use Mobile App to control and monitor in realtime all of your devices without writing one line of code.
 >
-> [@andreareginato](http://github.com/andreareginato), Founder of [Lelylan](http://lelylan.com). Follow  [@lelylan](https://twitter.com/lelylan)
+> [@andreareginato](http://github.com/andreareginato), Founder of [Lelylan](http://lelylan.com). Follow  [@lelylan](https://twitter.com/lelylan) on Twitter.
 
 ***
 
