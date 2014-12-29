@@ -10,4 +10,4 @@ ascoltatore.publish(topic, payload, function() {
 });
 ```
 
-If tooks few hours to find out the solution, although the implementation was a simple one, so I hope it will help somebody. Best!
+At this point everything will work like a charm. Best!
