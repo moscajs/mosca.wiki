@@ -1,5 +1,5 @@
 Since v0.13.0 Mosca support MQTT over Websocket through the
-[mows](http://npm.im/mows) package.
+[MQTT.js](http://npm.im/mqtt) package.
 
 It is very easy to use:
 
@@ -13,7 +13,7 @@ We just use an index.html file to make the calls:
   </head>
   <body>
     <script>
-      var client = mqtt.createClient();
+      var client = mqtt.connect();
 
       client.subscribe("mqtt/demo");
 
