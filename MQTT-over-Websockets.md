@@ -6,7 +6,8 @@ It is very easy to use:
 ## Client side
 
 We just use an index.html file to make the calls:
-```
+
+```html
 <html>
   <head>
     <script src="/mqtt.js"></script>
@@ -71,7 +72,7 @@ httpServ.listen(3000);
 
 The browserified bundle for MQTT.js/Mows for the MQTT websocket client is available in the public folder of the MQTT module. You can serve it using express like so:
 
-```
+```js
 var mosca = require("mosca");
 var broker = new mosca.Server({});
 var express = require("express");
