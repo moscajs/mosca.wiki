@@ -70,7 +70,7 @@ httpServ.listen(3000);
 
 ## MQTT.js Browserify Bundle
 
-The browserified bundle for MQTT.js/Mows for the MQTT websocket client is available in the public folder of the MQTT module. You can serve it using express like so:
+The browserified bundle for MQTT.js for the MQTT websocket client is available in the public folder of the Mosca module. You can serve it using express like so:
 
 ```js
 var mosca = require("mosca");
