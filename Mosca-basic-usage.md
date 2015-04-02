@@ -169,4 +169,13 @@ function setup() {
 
 ```
 
+Note: If you are using a non-standard redis port or redis is running on a different server, you will also need to set host and port in the persistence section. eg:
+```javascript
+persistence: {
+  factory: mosca.persistence.Redis,
+  host: 'your redis host',
+  port: 'your redis port'
+}
+```
+
 For more advanced features make sure you check the [Mosca advanced usage wiki page.](https://github.com/mcollina/mosca/wiki/Mosca-advanced-usage)
