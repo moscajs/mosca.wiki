@@ -117,6 +117,8 @@ You could just use NO settings at all and store everything in memory and not in 
   a parameter.
 * `published` : when a new message is published; the packet and the client are
   passed as parameters.
+* `delivered` : when a client has sent back a puback for a published message; the packet and the client are
+  passed as parameters.
 * `subscribed` : when a client is subscribed to a topic; the topic and the
   client are passed as parameters.
 * `unsubscribed` : when a client is unsubscribed to a topic; the topic and the
