@@ -49,7 +49,7 @@ function setup() {
 
 The `publish()` function allows to programatically publish a value to
 MQTT clients with full support of all distinctive MQTT features:
-offline, quality of server, and retained messages.
+offline, quality of service, and retained messages.
 
 ```javascript
 var message = {
