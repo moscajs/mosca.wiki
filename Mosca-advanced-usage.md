@@ -150,6 +150,7 @@ You could just use NO settings at all and store everything in memory and not in 
     - `bundle`, serve the bundled mqtt client
     - `static`, serve a directory
     - `stats`, publish the stats every 10s (default false).
+- `https`, an object similar to `http`, instead use secure Websockets connection if `secure` object is provided.
 
 
 
