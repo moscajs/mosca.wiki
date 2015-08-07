@@ -45,3 +45,9 @@ Author (Sam Matthews) can be reached at smatthews1999@gmail.com
 
 > DIoTY or Do Internet of Things Yourself provides you with a stable infrastructure to build your own IoT projects.  It's powered by Mosca's MQTT broker and comes with a [mobile app](http://dioty.co/mobile) to get you up and running fast. <br/>
 [@ward_vw](https://twitter.com/ward_vw) founder of [DIoTY.co](http://dioty.co/), Twitter: [@dioty_co](https://twitter.com/dioty_co)
+
+***
+
+### [Road Rules](http://roadrules.co)
+
+> Road Rules is an anti-distracted driving app. We understand that people do not want to give up the services on their phones even while driving. Road Rules automates tasks based on rules and context so that drivers are never distracted. MQTT is core to the Road Rules technology stack and Mosca is an integral part of that infrastructure.
