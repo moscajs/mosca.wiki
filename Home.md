@@ -11,11 +11,13 @@ That means that mosca implements the [mqtt](mqtt.org) protocol, so that you can 
 
 ## Features
 
-* MQTT 3.1 compliant.
+* MQTT 3.1 and 3.1.1 compliant.
 * QoS 0 and QoS 1.
 * Various storage options for QoS 1 offline packets, and subscriptions.
 * As fast as it is possible.
 * Usable inside ANY other node.js app.
+* Supports Node.js v0.10 and v0.12.
+* Supports io.js v1.x and v2.x and v3.x (please do not use v3.1.0)
 
 <a name="standalone"></a>
 
