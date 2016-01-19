@@ -141,9 +141,9 @@ You could just use NO settings at all and store everything in memory and not in 
 - `persistence`, the options for the persistence. A sub-key `factory` is used
    to specify what persistence to use.
 - `secure`, an object that includes three properties:
-- `port`, the port that will be used to open the secure server
-- `keyPath`, the path to the key
-- `certPath`, the path to the certificate
+    - `port`, the port that will be used to open the secure server
+    - `keyPath`, the path to the key
+    - `certPath`, the path to the certificate
 - `allowNonSecure`, starts both the secure and the unsecure sevrver.
 - `http`, an object that includes the properties:
     - `port`, the port that will be used to open the http server
