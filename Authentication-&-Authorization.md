@@ -4,7 +4,7 @@ With Mosca you can authorize a client defining three methods.
 * `#authorizePublish`
 * `#authorizeSubscribe`
 
-Those methods can be used to restric the accessible topics for a specific clients.
+Those methods can be used to restrict the accessible topics for a specific clients.
 Here is an example of a client that sends a username and a password during the connection phase and where the username will be saved and used later on. (To verify if a specific client can publish or subscribe for the specific user)
 
 ```javascript
