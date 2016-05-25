@@ -7,7 +7,7 @@ Here is the list of all the supported databases:
 * [LevelUp](http://mcollina.github.com/mosca/docs/lib/persistence/levelup.js.html)
 * [Memory](http://mcollina.github.com/mosca/docs/lib/persistence/memory.js.html)
 
-If you would to implement another database, feel free to submit a
+If you would like to implement another database, feel free to submit a
 pull-request.
 
 The wiring is easy:
