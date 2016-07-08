@@ -41,7 +41,7 @@ mosca -v --http-port 3000 --http-bundle --http-static ./ | bunyan
 ## Embedded Mosca
 
 ```js
-var mosca = require("./");
+var mosca = require("mosca");
 var server = new mosca.Server({
   http: {
     port: 3000,
@@ -60,7 +60,7 @@ like so:
 ```js
 var http     = require('http')
   , httpServ = http.createServer()
-  , mosca    = require('./')
+  , mosca    = require('mosca')
   , mqttServ = new mosca.Server({});
 
 mqttServ.attachHttpServer(httpServ);
