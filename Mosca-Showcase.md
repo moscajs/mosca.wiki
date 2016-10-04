@@ -51,3 +51,11 @@ Author (Sam Matthews) can be reached at smatthews1999@gmail.com
 ### [Road Rules](http://roadrules.co)
 
 > Road Rules is an anti-distracted driving app. We understand that people do not want to give up the services on their phones even while driving. Road Rules automates tasks based on rules and context so that drivers are never distracted. MQTT is core to the Road Rules technology stack and Mosca is an integral part of that infrastructure.
+
+***
+
+### [LWMQN - Lightweight MQTT Machine Network](http://lwmqn.github.io/)
+
+> LWMQN is an open source project that follows part of [OMA LWM2M v1.0](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0) specification to meet the minimum requirements of machine network management. LWMQN is based on MQTT.js, Mosca, LWM2M-like interfaces, and [IPSO](http://www.ipso-alliance.org/) smart object model. It provides server-side [mqtt-shepherd](https://github.com/lwmqn/mqtt-shepherd) and machine-side [mqtt-node](https://github.com/lwmqn/mqtt-node) libraries to make full-stack IoT development possible with JavaScript and Node.js. 
+Different from cloud-based solutions, LWMQN is finding its way to take care of **Local Area Machine Networks** with scale from tens to hundred of devices, but if you like to let your machines up to cloud, **Why Not**? **It's Node.js**!  
+Author: [simen](https://github.com/simenkid) (simenkid@gmail.com)
