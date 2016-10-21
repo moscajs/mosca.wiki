@@ -144,7 +144,7 @@ You could just use NO settings at all and store everything in memory and not in 
     - `port`, the port that will be used to open the secure server
     - `keyPath`, the path to the key
     - `certPath`, the path to the certificate
-- `allowNonSecure`, starts both the secure and the unsecure sevrver.
+- `allowNonSecure`, starts both the secure and the unsecure server.
 - `http`, an object that includes the properties:
     - `port`, the port that will be used to open the http server
     - `bundle`, serve the bundled mqtt client
