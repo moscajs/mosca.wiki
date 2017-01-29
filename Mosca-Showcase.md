@@ -59,3 +59,12 @@ Author (Sam Matthews) can be reached at smatthews1999@gmail.com
 > LWMQN is an open source project that follows part of [OMA LWM2M v1.0](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0) specification to meet the minimum requirements of machine network management. LWMQN is based on MQTT.js, Mosca, LWM2M-like interfaces, and [IPSO](http://www.ipso-alliance.org/) smart object model. It provides server-side **mqtt-shepherd** and machine-side **mqtt-node** libraries to make full-stack IoT development possible with JavaScript and Node.js. 
 Different from cloud-based solutions, LWMQN is finding its way to take care of **Local Area Machine Networks** with scale from tens to hundred of devices, but if you like to let your machines up to cloud, **Why Not**? **It's Node.js**!  
 Author: [simen](https://github.com/simenkid) (simenkid@gmail.com)
+
+### [Remote Pad - Server](https://github.com/comsolid/remote-pad-server)
+> [Remote Pad](https://github.com/comsolid/remote-pad) is a web app that allows you to play games on your computer using your smart phone as a remote controller. The principle is to exchange data in real time using the MQTT protocol and send strokes as if it were a keyboard.
+>
+> Checkout this 1 minute video of Remote Pad in action: <https://www.youtube.com/watch?v=93f1dRWxhyc>
+>
+> This project is presented by the [COMSOLiD](http://comsolid.org) Community.
+>
+> [@atilacamurca](http://github.com/atilacamurca) on GitHub. Follow [@atilacamurca](https://twitter.com/atilacamurca) on Twitter.
