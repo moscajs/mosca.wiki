@@ -31,6 +31,8 @@ In order to run the Mosca container you should:
 ```
 $ docker run -p 1883:1883 -p 80:80 -v /var/db/mosca:/db mosca:dev
 ```
+**Windows only:** You cannot map /db to a host directory. LevelDB uses nmap which is not compatible with a volume shared to a Windows host.
+
 
 The command line above will persist your data in the `/var/db/mosca`
 directory of the host.
