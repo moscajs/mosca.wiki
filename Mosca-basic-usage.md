@@ -129,7 +129,7 @@ function setup() {
 
 ```
 
-###In this example we will be using **redis**.
+### In this example we will be using **redis**.
 ```javascript
 var mosca = require('mosca')
 
