@@ -1,6 +1,6 @@
 ## All the types of brokers we can use:
 
-###On this section we will list all the pubsubsettings that you can use as mosca brokers (plus the options for each one).
+### On this section we will list all the pubsubsettings that you can use as mosca brokers (plus the options for each one).
 #### **- MongoDB**
 ```javascript
 var pubsubsettings = {
@@ -107,7 +107,7 @@ You could just use NO settings at all and store everything in memory and not in 
 
 ##Further Configuration
 
-###A few known events to listen for:
+### A few known events to listen for:
 
 * `clientConnected` : when a client is connected; the client is passed as a
   parameter.
@@ -125,7 +125,7 @@ You could just use NO settings at all and store everything in memory and not in 
   client are passed as parameters.
 
 
-###Other options of mosca (the ones we inserted in our moscaSettings var)
+### Other options of mosca (the ones we inserted in our moscaSettings var)
   Mosca Options:
 
 - `port`, the port where to create the server.
