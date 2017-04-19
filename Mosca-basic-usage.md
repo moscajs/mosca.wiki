@@ -1,8 +1,8 @@
-##Get me started
+## Get me started
 Mosca can be used into any Node.js app. 
 *As mentioned before you can use any broker that ascoltatore offers.*
 
-###Ok first things first.. Lets configure the server:
+### Ok first things first.. Lets configure the server:
 
 ==============================
 ##### A) Get mosca.
@@ -89,7 +89,7 @@ console.log('Client Disconnected:', client.id);
 
 ## Taratataaaa. And now, its time for a simple fully working example!
 
-###Lets put it all together now:
+### Lets put it all together now:
 ```javascript
 var mosca = require('mosca')
 
