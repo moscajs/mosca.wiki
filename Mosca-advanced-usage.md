@@ -81,7 +81,7 @@ var pubsubsettings = {
 
    Amqp options:
 
-- `client`, which is passed through to the amq.createConnection method;
+- `client`, which is passed through to the amqp.createConnection method;
 - `exchange`, the exchange name;
 - `amqp`, the amqp module (it will automatically be required if not present);
 
