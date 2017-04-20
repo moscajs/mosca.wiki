@@ -68,6 +68,12 @@ var pubsubsettings = {
 var pubsubsettings = {
   type: 'amqp',
   json: false,
+  client: {
+     host:'127.0.0.1',
+     port: 5672,
+     login: 'username',
+     password: 'pass'
+  },
   amqp: require('amqp'),
   exchange: 'ascolatore5672'
 };
