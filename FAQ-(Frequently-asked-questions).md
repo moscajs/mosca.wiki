@@ -1,4 +1,4 @@
-##1.
+## 1.
 
 Q: I'm confused, I see MQTT everywhere, I've seen mosquito mqtt, I've seen RabbitMQ, and then you throw Redis, Mongo, Mosquitto, ZeroMQ etc). What is the purpose of mosca anyway?
 
