@@ -111,7 +111,7 @@ var pubsubsettings = {
 You could just use NO settings at all and store everything in memory and not in a pub/sub broker
 
 
-##Further Configuration
+## Further Configuration
 
 ### A few known events to listen for:
 
@@ -160,7 +160,7 @@ You could just use NO settings at all and store everything in memory and not in 
 
 
 
-##Persistence
+## Persistence
 
 You can use Mongo, Redis and LevelUp for persistence storage (mostly for the offline messages feature)
 
