@@ -104,7 +104,7 @@ module.exports = {
 };
 ```
 
-Ad Mosca is based on Ascoltatori, [here](http://mcollina.github.com/ascoltatori#brokers) you can
+As Mosca is based on Ascoltatori, [here](http://mcollina.github.com/ascoltatori#brokers) you can
 find configuration examples covering Redis, MongoDB, AMQP, ZeroMQ and and MQTT brokers (e.g Mosquitto).
 
 
