@@ -180,7 +180,7 @@ Below are the options you can use for persistence.
 - `password`, the Redis' password.
 - `redisOpts`, the options for the Redis client.
 - `channel`, the pub/sub channel that will be used to synchronize the various clients. Defaults to `'moscaSync'`.
-- `ttl`, an object containing three values:
+- `ttl`, an object containing two values:
     - `subscriptions`, the time (ms) after which subscriptions will expire. It defaults to 1 hour.
     - `packets`, the time (ms) after which packets will expire.
 
