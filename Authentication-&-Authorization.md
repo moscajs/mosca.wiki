@@ -45,44 +45,40 @@ function setup() {
 ### Using Mosca's standalone authorizer with an embedded Mosca
 If you are using Mosca as embedded broker into your own application, but would still like to make use of its authorization feature with CLI as defined in the [Mosca as a standalone wiki page](Mosca-as-a-standalone-service.#authorization), you may proceed as described below.
 
-First, you should copy the `loadAuthorizer()` method out from `lib/cli.js` since it is defined as private. Or simply refer to it from below:
+First used a modified version of the `loadAuthorizer()` method out from `lib/cli.js`:
+
 ```javascript
 var fs = require("fs");
 var Authorizer = require("mosca/lib/authorizer");
 
-function loadAuthorizer(program, cb) {
-	if (program.credentials) {
-	    fs.readFile(program.credentials, function(err, data) {
-		    if (err) {
-		        cb(err);
-		        return;
-		    }
+function loadAuthorizer(credentialsFile, cb) {
+	if (credentialsFile) {
+		fs.readFile(credentialsFile, function(err, data) {
+			if (err) {
+				cb(err);
+				return;
+			}
 
-		    var authorizer = new Authorizer();
+			var authorizer = new Authorizer();
 
-		    try {
-		        authorizer.users = JSON.parse(data);
-		        cb(null, authorizer);
-		    } catch(err) {
-		        cb(err);
-		    }
-	    });
+			try {
+				authorizer.users = JSON.parse(data);
+				cb(null, authorizer);
+			} catch(err) {
+				cb(err);
+			}
+		});
 	} else {
-	    cb(null, null);
+		cb(null, null);
 	}
 }
-```
-
-Then add the `credentials` setting into your `moscaSettings` with the path to your credentials file.
-```javascript
-credentials: "config/mqtt_credentials.json"
 ```
 
 Finally, setup your authorizer in the `setup()` method like below:
 ```javascript
 function setup() {
 	// setup authorizer
-	loadAuthorizer(moscaSettings, function(err, authorizer) {
+	loadAuthorizer("/path/to/credentials.json", function(err, authorizer) {
 	    if (err) {
 		    // handle error here
 	    }
