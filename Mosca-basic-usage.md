@@ -117,6 +117,17 @@ server.on('clientConnected', function(client) {
 	console.log('client connected', client.id);		
 });
 
+// Sending data from mosca to clients
+var message = {
+  topic: '/hello/world',
+  payload: 'abcde', // or a Buffer
+  qos: 0, // 0, 1, or 2
+  retain: false // or true
+};
+server.publish(message, function() {
+  console.log('done!');
+});
+
 // fired when a message is received
 server.on('published', function(packet, client) {
   console.log('Published', packet.payload);
