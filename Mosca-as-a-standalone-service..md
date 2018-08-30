@@ -129,7 +129,7 @@ $ mosca --credentials ./credentials.json
 ```
 
 The patterns are checked and validated using [Minimatch](https://github.com/isaacs/minimatch).
-The credentials file can be automatically reladed by Mosca if it receives a `SIGHUP`.
+The credentials file is automatically reloaded by Mosca when it receives a `SIGHUP`.
 
 
 ### Persistence
