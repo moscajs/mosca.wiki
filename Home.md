@@ -34,7 +34,7 @@ Some of the brokers it supports are the following:
 
 
 
-Mosca can operate BOTH as a standalone version or as a node.js module.
+Mosca can operate BOTH as a standalone version or as a node.js modules.
 
 ## Get started
 To get started head right to the [basic usage page](https://github.com/mcollina/mosca/wiki/Mosca-basic-usage).
